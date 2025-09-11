@@ -59,7 +59,7 @@ Tuliskan penjelasan singkat (1–3 kalimat) untuk tiap komponen berikut:
 ---
 
 ## 4. Diagram MVC dan Cara kerjanya
-![Diagram MVC](./gambar/DiagramMVC.png)
+![Diagram mVC](./gambar/DiagramMVC.png)
 
 **Penjelasan alur MVC:**  
 1. *User* mengirim request melalui browser.  
