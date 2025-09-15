@@ -50,7 +50,7 @@ Tuliskan penjelasan singkat (1–3 kalimat) untuk tiap komponen berikut:
 - public/ → Folder yang dapat diakses browser, berisi `index.php` dan asset publik.  
 - resources/ → File view (Blade), CSS, JS, dan file bahasa.  
 - routes/ → Berisi definisi route (`web.php`, `api.php`).  
-- storage/ → Menyimpan log, cache, file upload, dan session.  
+- storage/ → Menyimpan log, cache, file upload, dan session.. 
 - tests/ → Menyimpan file untuk unit testing.  
 - vendor/ → Berisi semua dependency dari Composer.  
 - .env → File konfigurasi environment seperti database, app key, dll.  
@@ -64,7 +64,8 @@ Tuliskan penjelasan singkat (1–3 kalimat) untuk tiap komponen berikut:
 **Penjelasan alur MVC:**  
 1. *User* mengirim request melalui browser.  
 2. *Routing* menentukan controller mana yang dipanggil.  
-3. *Controller* memproses request dan memanggil *Model* untuk mengakses database.  
+3. *Controller* memproses request d
+an memanggil *Model* untuk mengakses database.  
 4. *Model* mengirim data kembali ke controller.  
 5. **Controller* meneruskan data ke *View*.  
 6. *View* menampilkan data ke user melalui browser.  
